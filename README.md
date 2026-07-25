@@ -1,5 +1,5 @@
-# Fullscreen Mode
 
+# <img src="https://github.com/visnudeva/FullScreenMode/blob/main/docs/assets/logo.png?raw=true" width="100"> Fullscreen Mode
 
 <table>
   <tr>
@@ -8,6 +8,9 @@
       Automatically raises brightness, adjusts volume, and can toggle Bluetooth when you enter fullscreen media,<br>
       then restores your previous settings when you exit.<br>
       Control everything from Quick Settings or the preferences window.
+    </td>
+    <td>
+      <img src="https://github.com/visnudeva/FullScreenMode/blob/main/docs/assets/Screenshot.png?raw=true" width="600">
     </td>
   </tr>
 </table>
