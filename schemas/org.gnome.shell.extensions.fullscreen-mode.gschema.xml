@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist>
+  <schema id="org.gnome.shell.extensions.fullscreen-mode"
+          path="/org/gnome/shell/extensions/fullscreen-mode/">
+    <key name="extension-enabled" type="b">
+      <default>true</default>
+      <summary>Extension enabled</summary>
+      <description>When disabled, fullscreen mode adjustments are paused.</description>
+    </key>
+    <key name="saved-brightness" type="d">
+      <default>-1</default>
+      <summary>Saved user brightness</summary>
+      <description>Last manually set brightness level (0.0-1.0), restored across reboots and after fullscreen mode.</description>
+    </key>
+    <key name="saved-volume" type="d">
+      <default>-1</default>
+      <summary>Saved user volume</summary>
+      <description>Last manually set output volume (0.0-1.0), restored after fullscreen mode.</description>
+    </key>
+    <key name="enable-brightness" type="b">
+      <default>true</default>
+      <summary>Raise brightness in fullscreen</summary>
+      <description>Automatically set brightness to maximum when fullscreen video mode is active.</description>
+    </key>
+    <key name="enable-volume" type="b">
+      <default>true</default>
+      <summary>Raise volume in fullscreen</summary>
+      <description>Automatically adjust output volume when fullscreen video mode is active.</description>
+    </key>
+    <key name="fullscreen-volume" type="d">
+      <default>0.75</default>
+      <summary>Fullscreen target volume</summary>
+      <description>Output volume level (0.0-1.0) to apply when fullscreen video mode is active.</description>
+    </key>
+    <key name="enable-bluetooth" type="b">
+      <default>false</default>
+      <summary>Toggle Bluetooth in fullscreen</summary>
+      <description>Turn Bluetooth on when entering fullscreen video mode and off when exiting.</description>
+    </key>
+    <key name="bluetooth-off-delay" type="i">
+      <default>300</default>
+      <summary>Bluetooth off delay</summary>
+      <description>Seconds to wait after leaving fullscreen before turning Bluetooth off. Choices: 60, 300, 600, 900 (1, 5, 10, or 15 minutes), or -1 to keep Bluetooth on. Default is 300 (5 minutes).</description>
+    </key>
+    <key name="enable-volume-boost" type="b">
+      <default>false</default>
+      <summary>Boost volume to 150%</summary>
+      <description>Manually boost output volume to 150% from Quick Settings while fullscreen video mode is active.</description>
+    </key>
+  </schema>
+</schemalist>

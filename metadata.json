@@ -1,0 +1,16 @@
+{
+  "description": "Automatically adjusts brightness, volume, and Bluetooth when watching fullscreen videos, with configurable toggles and volume controls.",
+  "donations": {
+    "kofi": "visnu_deva"
+  },
+  "name": "Fullscreen Mode",
+  "settings-schema": "org.gnome.shell.extensions.fullscreen-mode",
+  "shell-version": [
+    "48",
+    "49",
+    "50"
+  ],
+  "url": "https://github.com/visnudeva/fullscreen-mode",
+  "uuid": "fullscreen-mode@visnudeva.github.io",
+  "version": 1
+}
