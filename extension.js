@@ -435,6 +435,10 @@ export default class FullscreenModeExtension extends Extension {
             this,
         );
 
+        if (this._monitorTimeoutId) {
+            GLib.source_remove(this._monitorTimeoutId);
+            this._monitorTimeoutId = null;
+        }
         this._monitorTimeoutId = GLib.timeout_add_seconds(GLib.PRIORITY_DEFAULT, MONITOR_INTERVAL_SEC, () => {
             this._checkFullscreenVideo();
             return GLib.SOURCE_CONTINUE;
